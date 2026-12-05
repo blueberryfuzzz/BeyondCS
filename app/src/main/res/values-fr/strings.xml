@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BEYOND CS</string>
+    <string name="brand_beyond">BEYOND</string>
+    <string name="brand_cs_pill">CS</string>
+    <string name="splash_tagline">Des pépites d\'informatique au lieu de scroller.</string>
+
+    <!-- Navigation -->
+    <string name="nav_feed">Découvrir</string>
+    <string name="nav_review">Réviser</string>
+    <string name="nav_saved">Favoris</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_admin">Admin</string>
+
+    <!-- Topics -->
+    <string name="topic_all">Tout</string>
+    <string name="topic_programming">Code</string>
+    <string name="topic_cybersecurity">Cyber &amp; Réseaux</string>
+    <string name="topic_ai_ml">IA &amp; ML</string>
+    <string name="topic_databases_cloud">BD &amp; Cloud</string>
+
+    <!-- Auth -->
+    <string name="login_title">Bon retour, esprit curieux</string>
+    <string name="login_subtitle">Des concepts CS en 30 secondes t\'attendent.</string>
+    <string name="signup_title">Rejoindre BEYOND CS</string>
+    <string name="signup_subtitle">Choisis tes thèmes et apprends chaque jour.</string>
+    <string name="hint_name">Ton prénom (ex. Emna)</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe (6+ caractères)</string>
+    <string name="label_pick_interests">Qu\'est-ce qui t\'intrigue ? (1 min.)</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_signup">Créer un compte</string>
+    <string name="link_to_signup">Nouveau ici ? Créer un compte</string>
+    <string name="link_to_login">Déjà un compte ? Se connecter</string>
+    <string name="err_empty_fields">Merci de remplir tous les champs.</string>
+    <string name="err_short_password">Le mot de passe doit faire au moins 6 caractères.</string>
+    <string name="err_pick_one_interest">Choisis au moins un thème pour personnaliser ton fil.</string>
+    <string name="err_auth_generic">Erreur d\'authentification : %1$s</string>
+
+    <!-- Feed -->
+    <string name="greeting_morning">Bonjour, %1$s</string>
+    <string name="greeting_afternoon">Bon après-midi, %1$s</string>
+    <string name="greeting_evening">Bonsoir, %1$s</string>
+    <string name="greeting_default_name">Explorateur</string>
+    <string name="streak_badge">%1$d</string>
+    <string name="read_time_fmt">~%1$d min</string>
+    <string name="read_time_sec">~30 sec</string>
+    <string name="source_fmt">Source : %1$s</string>
+    <string name="ask_ai_soon">Demander à l\'IA • bientôt</string>
+    <string name="action_got_it">Compris</string>
+    <string name="action_snooze">Plus tard</string>
+    <string name="action_hide">Masquer</string>
+    <string name="toast_snoozed">Reporté de 24h. À demain !</string>
+    <string name="toast_hidden">Compris, nous en montrerons moins.</string>
+    <string name="toast_streak_up">Série de %1$d jours ! Garde la flamme !</string>
+    <string name="snackbar_quiz_ready">Lu ! Un mini quiz de 10s ?</string>
+    <string name="snackbar_take_quiz">Quiz</string>
+    <string name="empty_feed_title">Tu es à jour !</string>
+    <string name="empty_feed_body">Prends l\'air une minute, ou charge les faits de départ ci-dessous.</string>
+    <string name="btn_seed_facts">Charger 30 faits CS</string>
+    <string name="error_generic_title">Oups, petit bug dans la matrice</string>
+    <string name="btn_retry">Réessayer</string>
+
+    <!-- Quiz -->
+    <string name="quiz_badge">Quiz Express</string>
+    <string name="quiz_loading">Chargement du mini quiz...</string>
+    <string name="quiz_correct_title">Bien joué !</string>
+    <string name="quiz_wrong_title">Presque ! Voici pourquoi :</string>
+    <string name="btn_quiz_done">Retour au fil</string>
+    <string name="quiz_not_found">Pas encore de quiz pour ce fait.</string>
+
+    <!-- Review -->
+    <string name="review_title">Rappels</string>
+    <string name="review_subtitle">Répétition espacée pour retenir durablement.</string>
+    <string name="review_due_count">%1$d à réviser</string>
+    <string name="review_tap_to_flip">Touche la carte pour voir la réponse</string>
+    <string name="review_tap_to_hide">Touche la carte pour masquer</string>
+    <string name="btn_remember">Je me souviens</string>
+    <string name="btn_forgot">Oublié</string>
+    <string name="toast_remembered">Mémorisé ! Prochaine révision dans %1$d jours.</string>
+    <string name="toast_forgot">Pas grave ! On le revoit demain.</string>
+    <string name="empty_review_title">Mémoire au top !</string>
+    <string name="empty_review_body">Lis quelques faits dans ton fil et reviens dans quelques jours.</string>
+
+    <!-- Saved Links -->
+    <string name="saved_title">Liens Sauvegardés</string>
+    <string name="saved_subtitle">Articles partagés depuis ton navigateur.</string>
+    <string name="btn_add_link">Ajouter</string>
+    <string name="dialog_save_title">Sauvegarder dans BEYOND</string>
+    <string name="hint_link_url">https://...</string>
+    <string name="hint_link_title">Titre (ex. Comment marche le DNS)</string>
+    <string name="hint_link_note">Petite note (optionnel)</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="err_invalid_url">Entre une URL valide.</string>
+    <string name="toast_link_saved">Lien enregistré dans BEYOND !</string>
+    <string name="toast_link_deleted">Lien supprimé.</string>
+    <string name="empty_saved_title">Aucun lien sauvegardé</string>
+    <string name="empty_saved_body">Partage un lien depuis ton navigateur vers BEYOND CS ou appuie sur +.</string>
+
+    <!-- Profile -->
+    <string name="profile_stats_read">Faits Lus</string>
+    <string name="profile_stats_quiz">Précision Quiz</string>
+    <string name="profile_stats_streak">Série (j)</string>
+    <string name="profile_interests_title">Tes Centres d\'Intérêt</string>
+    <string name="profile_interests_hint">Touche les badges pour ajuster ton fil.</string>
+    <string name="toast_interests_updated">Intérêts mis à jour !</string>
+    <string name="btn_logout">Se déconnecter</string>
+    <string name="toast_seed_success">30 faits et 15 quiz ajoutés ! Tire pour rafraîchir.</string>
+    <string name="toast_seed_already">Les faits de départ sont déjà chargés !</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_title">Studio Propriétaire</string>
+    <string name="admin_tab_inbox">Boîte</string>
+    <string name="admin_tab_add">Ajouter</string>
+    <string name="admin_tab_sources">Sources</string>
+    <string name="admin_tab_topics">Thèmes</string>
+
+    <!-- Admin Inbox -->
+    <string name="inbox_needs_review">À vérifier</string>
+    <string name="inbox_no_draft">Pas de brouillon IA — toucher pour écrire</string>
+    <string name="inbox_view_source">Voir la source</string>
+    <string name="inbox_approve">Approuver</string>
+    <string name="inbox_skip">Ignorer</string>
+    <string name="inbox_load_more">Charger plus</string>
+    <string name="inbox_bulk_count">%1$d sélectionné(s)</string>
+    <string name="inbox_approve_selected">Approuver sélection</string>
+    <string name="inbox_skip_selected">Ignorer sélection</string>
+    <string name="inbox_clear_selection">Effacer</string>
+    <string name="inbox_suggested_new_topic">L\'IA suggère un thème : %1$s</string>
+    <string name="inbox_approved_snack">Publié dans le fil !</string>
+    <string name="inbox_skipped_snack">Candidat ignoré.</string>
+    <string name="inbox_undo">ANNULER</string>
+    <string name="inbox_undone">Action annulée !</string>
+    <string name="inbox_bulk_done">%1$d éléments mis à jour.</string>
+    <string name="empty_inbox_title">Boîte vide.</string>
+    <string name="empty_inbox_body">Le web est calme pour l\'instant.</string>
+
+    <!-- Edit Draft / Manual Add -->
+    <string name="edit_draft_title">Modifier &amp; Publier</string>
+    <string name="btn_publish">Publier</string>
+    <string name="add_manual_title">Créer un Fait</string>
+    <string name="add_paste_link_title">Mettre un lien en file IA</string>
+    <string name="add_paste_link_hint">Colle une URL et le fetcher générera un brouillon au prochain passage.</string>
+    <string name="btn_queue_link">Envoyer à l\'IA</string>
+    <string name="toast_link_queued">Ajouté à la boîte pour rédaction IA !</string>
+    <string name="hint_fact_title">Titre du fait</string>
+    <string name="hint_fact_body">Corps court (2-4 phrases)</string>
+    <string name="hint_fact_emoji">Emoji (ex. ⚡)</string>
+    <string name="hint_fact_read_mins">Minutes (1-3)</string>
+    <string name="hint_fact_difficulty">Difficulté (1-3)</string>
+    <string name="hint_source_name">Nom de la source</string>
+    <string name="hint_source_url">URL source (https://...)</string>
+    <string name="label_topic">Thème</string>
+    <string name="label_optional_quiz">Mini Quiz optionnel</string>
+    <string name="hint_quiz_question">Question du quiz (optionnel)</string>
+    <string name="hint_quiz_opt_1">Option 1</string>
+    <string name="hint_quiz_opt_2">Option 2</string>
+    <string name="hint_quiz_opt_3">Option 3</string>
+    <string name="hint_quiz_opt_4">Option 4</string>
+    <string name="hint_quiz_correct">Index correct (0-3)</string>
+    <string name="hint_quiz_explanation">Explication</string>
+    <string name="toast_published">Publié sur BEYOND CS !</string>
+    <string name="err_quiz_incomplete">Remplis la question et au moins 3 options.</string>
+
+    <!-- Admin Sources -->
+    <string name="sources_add_btn">Ajouter source</string>
+    <string name="sources_import_btn">Importer 12 flux RSS de départ</string>
+    <string name="sources_migrate_btn">Migrer faits existants -> published</string>
+    <string name="sources_last_fetched">Dernier fetch : %1$s</string>
+    <string name="sources_never_fetched">Jamais récupéré</string>
+    <string name="sources_error_fmt">Erreur : %1$s</string>
+    <string name="dialog_add_source_title">Ajouter flux RSS / Atom</string>
+    <string name="hint_source_feed_url">URL du flux RSS/Atom (https://...)</string>
+    <string name="toast_source_saved">Source enregistrée !</string>
+    <string name="toast_source_deleted">Source supprimée.</string>
+    <string name="toast_sources_seeded">Flux de départ importés !</string>
+    <string name="toast_migration_done">%1$d faits migrés en published !</string>
+
+    <!-- Admin Topics -->
+    <string name="topics_add_btn">Ajouter thème</string>
+    <string name="topics_seed_btn">Créer les 4 thèmes de base</string>
+    <string name="dialog_topic_title">Détails du Thème</string>
+    <string name="hint_topic_name">Nom du thème</string>
+    <string name="hint_topic_emoji">Emoji (ex. 🔐)</string>
+    <string name="hint_topic_order">Ordre (1, 2, 3...)</string>
+    <string name="label_pick_pastel">Choisir couleur pastel</string>
+    <string name="toast_topic_saved">Thème enregistré !</string>
+    <string name="toast_topics_seeded">Thèmes de base créés !</string>
+</resources>

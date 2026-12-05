@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Template defaults (kept so nothing breaks) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark Mode Pastel Canvas -->
+    <color name="bg_cream">#14121D</color>
+    <color name="bg_surface">#1E1B2B</color>
+    <color name="bg_surface_soft">#282438</color>
+    <color name="bg_nav_bar">#1B1826</color>
+    <color name="divider_soft">#332E45</color>
+
+    <!-- High-Contrast Light Inks -->
+    <color name="ink_primary">#F5F2FA</color>
+    <color name="ink_secondary">#C9C1D9</color>
+    <color name="ink_muted">#938AA8</color>
+    <color name="ink_on_accent">#FFFFFF</color>
+
+    <!-- Brand Accent -->
+    <color name="accent_primary">#8E80FF</color>
+    <color name="accent_primary_dark">#6C5CE7</color>
+    <color name="accent_primary_soft">#2D264D</color>
+
+    <!-- Streak & Feedback -->
+    <color name="streak_flame">#FF8F5C</color>
+    <color name="streak_flame_bg">#3A231E</color>
+    <color name="success_color">#56D9A8</color>
+    <color name="success_bg">#1A332A</color>
+    <color name="error_color">#FF7C92</color>
+    <color name="error_bg">#3B2028</color>
+    <color name="butter_yellow">#FFD966</color>
+    <color name="butter_bg">#362E1B</color>
+    <color name="warning_ink">#FFD966</color>
+    <color name="soft_pink">#422532</color>
+
+    <!-- Neutral Fallback Pastel -->
+    <color name="topic_neutral_card">#252233</color>
+    <color name="topic_neutral_chip">#342F47</color>
+    <color name="topic_neutral_tint">#C7BEDB</color>
+
+    <!-- Topic Pastels Adapted for Dark Mode -->
+    <color name="topic_prog_card">#27223B</color>
+    <color name="topic_prog_chip">#372F54</color>
+    <color name="topic_prog_tint">#B8AEFF</color>
+
+    <color name="topic_cyber_card">#1A2D28</color>
+    <color name="topic_cyber_chip">#233E37</color>
+    <color name="topic_cyber_tint">#6CE0B6</color>
+
+    <color name="topic_ai_card">#342321</color>
+    <color name="topic_ai_chip">#492F2B</color>
+    <color name="topic_ai_tint">#FFA282</color>
+
+    <color name="topic_db_card">#1C293B</color>
+    <color name="topic_db_chip">#253852</color>
+    <color name="topic_db_tint">#78BCFF</color>
+
+    <!-- Shimmer & Splash Gradients -->
+    <color name="shimmer_base">#262234</color>
+    <color name="shimmer_highlight">#352F47</color>
+    <color name="splash_grad_start">#211B38</color>
+    <color name="splash_grad_mid">#2C1F2B</color>
+    <color name="splash_grad_end">#14121D</color>
+</resources>

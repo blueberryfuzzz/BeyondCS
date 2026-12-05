@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "932242288437",
+    "project_id": "beyondcs",
+    "storage_bucket": "beyondcs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932242288437:android:36cec2caadcabc7deea67c",
+        "android_client_info": {
+          "package_name": "com.beyond.cs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfuIcxDWfajf1Hls-7_9GUI4bNROgpxYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

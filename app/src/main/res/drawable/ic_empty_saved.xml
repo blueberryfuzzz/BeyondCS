@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="120dp"
+    android:viewportWidth="140"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="@color/topic_db_card"
+        android:pathData="M45,24 L95,24 A10,10 0 0 1 105,34 L105,98 L70,80 L35,98 L35,34 A10,10 0 0 1 45,24 Z" />
+    <path
+        android:fillColor="@color/topic_db_tint"
+        android:pathData="M70,40 L74,49 L84,50 L76,57 L78,67 L70,62 L62,67 L64,57 L56,50 L66,49 Z" />
+</vector>

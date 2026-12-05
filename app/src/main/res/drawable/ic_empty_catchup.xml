@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="120dp"
+    android:viewportWidth="140"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="@color/topic_cyber_card"
+        android:pathData="M34,86 C20,86 14,74 20,62 C25,52 38,50 44,53 C48,36 66,28 84,34 C99,39 107,52 104,64 C116,65 123,74 120,83 C117,90 108,92 98,92 L38,92 Z" />
+    <path
+        android:fillColor="@color/topic_cyber_tint"
+        android:pathData="M56,64 C56,66.2 54.2,68 52,68 C49.8,68 48,66.2 48,64 C48,61.8 49.8,60 52,60 C54.2,60 56,61.8 56,64 Z M92,64 C92,66.2 90.2,68 88,68 C85.8,68 84,66.2 84,64 C84,61.8 85.8,60 88,60 C90.2,60 92,61.8 92,64 Z" />
+    <path
+        android:strokeColor="@color/topic_cyber_tint"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M60,74 Q70,83 80,74" />
+    <path
+        android:fillColor="@color/butter_yellow"
+        android:pathData="M24,34 L27,40 L33,43 L27,46 L24,52 L21,46 L15,43 L21,40 Z" />
+</vector>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/inboxCard"
+    style="@style/Beyond.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/spacing_md"
+    android:layout_marginBottom="@dimen/spacing_md"
+    app:cardBackgroundColor="@color/topic_prog_card"
+    app:strokeColor="@color/accent_primary"
+    app:strokeWidth="0dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_lg">
+        <!-- Meta Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tvEmoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💡"
+                android:textSize="26sp" />
+            <TextView
+                android:id="@+id/tvTopicChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:background="@drawable/bg_pill_badge"
+                android:fontFamily="@font/nunito_bold"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="4dp"
+                android:textSize="12sp" />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:orientation="horizontal">
+                <View
+                    android:id="@+id/dot1"
+                    android:layout_width="@dimen/difficulty_dot_size"
+                    android:layout_height="@dimen/difficulty_dot_size"
+                    android:background="@drawable/bg_dot_active" />
+                <View
+                    android:id="@+id/dot2"
+                    android:layout_width="@dimen/difficulty_dot_size"
+                    android:layout_height="@dimen/difficulty_dot_size"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/bg_dot_inactive" />
+                <View
+                    android:id="@+id/dot3"
+                    android:layout_width="@dimen/difficulty_dot_size"
+                    android:layout_height="@dimen/difficulty_dot_size"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/bg_dot_inactive" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/tvReadTime"
+                style="@style/Beyond.Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill_badge"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:text="@string/read_time_sec" />
+        </LinearLayout>
+        <!-- Needs Review Warning Chip + New Topic Suggestion -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipNeedsReview"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:text="@string/inbox_needs_review"
+                android:textColor="@color/warning_ink"
+                android:textSize="11sp"
+                android:visibility="gone"
+                app:chipBackgroundColor="@color/butter_bg"
+                app:chipCornerRadius="999dp"
+                app:chipIcon="@drawable/ic_warning"
+                app:chipStrokeWidth="0dp" />
+            <TextView
+                android:id="@+id/tvSuggestedNewTopic"
+                style="@style/Beyond.Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:textColor="@color/accent_primary"
+                android:visibility="gone" />
+        </LinearLayout>
+        <!-- Draft or Raw Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/Beyond.Text.CardTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm" />
+        <!-- Draft Body or Raw Summary -->
+        <TextView
+            android:id="@+id/tvBody"
+            style="@style/Beyond.Text.CardBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs" />
+        <!-- Draft Quiz Preview Box -->
+        <LinearLayout
+            android:id="@+id/quizPreviewBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:background="@drawable/bg_quiz_option_default"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_md"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/tvQuizQuestion"
+                style="@style/Beyond.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/ink_primary"
+                android:textSize="13sp" />
+            <TextView
+                android:id="@+id/tvQuizOptions"
+                style="@style/Beyond.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:lineSpacingMultiplier="1.3"
+                android:textColor="@color/ink_secondary" />
+        </LinearLayout>
+        <!-- Source + View Source Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tvSource"
+                style="@style/Beyond.Text.Caption"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewSource"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:fontFamily="@font/nunito_bold"
+                android:text="@string/inbox_view_source"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_open_external"
+                app:iconSize="15dp" />
+        </LinearLayout>
+        <!-- Approve / Skip Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSkip"
+                style="@style/Beyond.Button.Action"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:layout_weight="1"
+                android:text="@string/inbox_skip"
+                android:textColor="@color/error_color"
+                app:backgroundTint="@color/error_bg"
+                app:icon="@drawable/ic_skip"
+                app:iconTint="@color/error_color" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnApprove"
+                style="@style/Beyond.Button.Action"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/inbox_approve"
+                android:textColor="@color/success_color"
+                app:backgroundTint="@color/success_bg"
+                app:icon="@drawable/ic_check"
+                app:iconTint="@color/success_color" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+

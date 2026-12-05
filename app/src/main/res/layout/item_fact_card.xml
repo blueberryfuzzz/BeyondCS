@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/factCard"
+    style="@style/Beyond.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/spacing_md"
+    android:layout_marginBottom="@dimen/spacing_md"
+    app:cardBackgroundColor="@color/topic_prog_card">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_lg">
+        <!-- Top Meta Row: Emoji + Topic Badge + Difficulty Dots + Read Time -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tvEmoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💡"
+                android:textSize="28sp" />
+            <TextView
+                android:id="@+id/tvTopicChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:background="@drawable/bg_pill_badge"
+                android:fontFamily="@font/nunito_bold"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="4dp"
+                android:text="@string/topic_programming"
+                android:textColor="@color/ink_primary"
+                android:textSize="12sp" />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+            <!-- 3-dot Difficulty Indicator -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <View
+                    android:id="@+id/dot1"
+                    android:layout_width="@dimen/difficulty_dot_size"
+                    android:layout_height="@dimen/difficulty_dot_size"
+                    android:background="@drawable/bg_dot_active" />
+                <View
+                    android:id="@+id/dot2"
+                    android:layout_width="@dimen/difficulty_dot_size"
+                    android:layout_height="@dimen/difficulty_dot_size"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/bg_dot_inactive" />
+                <View
+                    android:id="@+id/dot3"
+                    android:layout_width="@dimen/difficulty_dot_size"
+                    android:layout_height="@dimen/difficulty_dot_size"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/bg_dot_inactive" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/tvReadTime"
+                style="@style/Beyond.Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill_badge"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:text="~1 min read" />
+        </LinearLayout>
+        <!-- Fact Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/Beyond.Text.CardTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:text="Why HashMaps are O(1)" />
+        <!-- Bite-Sized Explanation Body -->
+        <TextView
+            android:id="@+id/tvBody"
+            style="@style/Beyond.Text.CardBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:text="Instead of scanning every element, a hash function converts your key straight into
+an array index." />
+        <!-- Source & Future AI Explainer Chip -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tvSource"
+                style="@style/Beyond.Text.Caption"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Source: CS50" />
+            <!-- Visible but disabled placeholder for future AI feature -->
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAskAi"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:alpha="0.65"
+                android:enabled="false"
+                android:text="@string/ask_ai_soon"
+                android:textColor="@color/ink_muted"
+                android:textSize="11sp"
+                app:chipBackgroundColor="@color/bg_surface"
+                app:chipCornerRadius="999dp"
+                app:chipIcon="@drawable/ic_sparkle_ai"
+                app:chipIconSize="14dp"
+                app:chipStrokeWidth="0dp" />
+        </LinearLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:background="@color/divider_soft" />
+        <!-- Exactly 3 Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGotIt"
+                style="@style/Beyond.Button.Action"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/action_got_it"
+                android:textColor="@color/success_color"
+                app:backgroundTint="@color/bg_surface"
+                app:icon="@drawable/ic_check"
+                app:iconTint="@color/success_color" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSnooze"
+                style="@style/Beyond.Button.Action"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/spacing_xs"
+                android:layout_weight="1"
+                android:text="@string/action_snooze"
+                android:textColor="@color/accent_primary"
+                app:backgroundTint="@color/bg_surface"
+                app:icon="@drawable/ic_snooze"
+                app:iconTint="@color/accent_primary" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHide"
+                style="@style/Beyond.Button.Action"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/action_hide"
+                android:textColor="@color/ink_muted"
+                app:backgroundTint="@color/bg_surface"
+                app:icon="@drawable/ic_eye_off"
+                app:iconTint="@color/ink_muted" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

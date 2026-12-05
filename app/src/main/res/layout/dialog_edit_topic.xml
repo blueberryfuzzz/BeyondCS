@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_lg">
+    <TextView
+        style="@style/Beyond.Text.Headline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/dialog_topic_title" />
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Beyond.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:hint="@string/hint_topic_name">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etTopicName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:orientation="horizontal">
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Beyond.TextInputLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:layout_weight="1"
+            android:hint="@string/hint_topic_emoji">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTopicEmoji"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Beyond.TextInputLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_xs"
+            android:layout_weight="1"
+            android:hint="@string/hint_topic_order">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTopicOrder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number" />
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+    <TextView
+        style="@style/Beyond.Text.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:text="@string/label_pick_pastel" />
+    <!-- Pastel Color Swatch Picker -->
+    <LinearLayout
+        android:id="@+id/swatchContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:orientation="horizontal">
+        <View
+            android:id="@+id/swatch0"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:background="@drawable/bg_circle_favicon"
+            android:backgroundTint="#6C5CE7" />
+        <View
+            android:id="@+id/swatch1"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:background="@drawable/bg_circle_favicon"
+            android:backgroundTint="#1F9D70" />
+        <View
+            android:id="@+id/swatch2"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:background="@drawable/bg_circle_favicon"
+            android:backgroundTint="#DF6338" />
+        <View
+            android:id="@+id/swatch3"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:background="@drawable/bg_circle_favicon"
+            android:backgroundTint="#2B7FD9" />
+        <View
+            android:id="@+id/swatch4"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:background="@drawable/bg_circle_favicon"
+            android:backgroundTint="#D94B8C" />
+        <View
+            android:id="@+id/swatch5"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="@drawable/bg_circle_favicon"
+            android:backgroundTint="#D49A1A" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:gravity="end"
+        android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancel"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_cancel"
+            android:textAllCaps="false" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            style="@style/Beyond.Button.Primary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:paddingHorizontal="@dimen/spacing_lg"
+            android:text="@string/btn_save" />
+    </LinearLayout>
+</LinearLayout>
+

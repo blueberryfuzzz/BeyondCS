@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_lg">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_badge"
+                    android:backgroundTint="@color/accent_primary_soft"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="6dp"
+                    android:text="@string/quiz_badge"
+                    android:textColor="@color/accent_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/spacing_xl" />
+            <LinearLayout
+                android:id="@+id/quizContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Beyond.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_lg"
+                    app:cardBackgroundColor="@color/topic_prog_card">
+                    <TextView
+                        android:id="@+id/tvQuestion"
+                        style="@style/Beyond.Text.CardTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="@dimen/spacing_lg"
+                        android:text="Question text" />
+                </com.google.android.material.card.MaterialCardView>
+                <!-- 4 Multiple Choice Options -->
+                <TextView
+                    android:id="@+id/tvOption0"
+                    style="@style/Beyond.Text.CardBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_lg"
+                    android:background="@drawable/bg_quiz_option_default"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/nunito_bold"
+                    android:minHeight="54dp"
+                    android:padding="@dimen/spacing_md"
+                    android:textColor="@color/ink_primary" />
+                <TextView
+                    android:id="@+id/tvOption1"
+                    style="@style/Beyond.Text.CardBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:background="@drawable/bg_quiz_option_default"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/nunito_bold"
+                    android:minHeight="54dp"
+                    android:padding="@dimen/spacing_md"
+                    android:textColor="@color/ink_primary" />
+                <TextView
+                    android:id="@+id/tvOption2"
+                    style="@style/Beyond.Text.CardBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:background="@drawable/bg_quiz_option_default"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/nunito_bold"
+                    android:minHeight="54dp"
+                    android:padding="@dimen/spacing_md"
+                    android:textColor="@color/ink_primary" />
+                <TextView
+                    android:id="@+id/tvOption3"
+                    style="@style/Beyond.Text.CardBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:background="@drawable/bg_quiz_option_default"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/nunito_bold"
+                    android:minHeight="54dp"
+                    android:padding="@dimen/spacing_md"
+                    android:textColor="@color/ink_primary" />
+                <!-- Explanation Card (slides in after answering) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/explanationCard"
+                    style="@style/Beyond.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_lg"
+                android:visibility="gone"
+                app:cardBackgroundColor="@color/bg_surface">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/spacing_lg">
+                    <TextView
+                        android:id="@+id/tvResultTitle"
+                        style="@style/Beyond.Text.CardTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/quiz_correct_title" />
+                    <TextView
+                        android:id="@+id/tvExplanation"
+                        style="@style/Beyond.Text.CardBody"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_xs" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDone"
+                style="@style/Beyond.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_lg"
+                android:text="@string/btn_quiz_done"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+<com.beyond.cs.ui.common.ConfettiView
+android:id="@+id/confettiView"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:elevation="12dp"
+android:visibility="gone" />
+    </FrameLayout>
+

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BEYOND CS</string>
+    <string name="brand_beyond">BEYOND</string>
+    <string name="brand_cs_pill">CS</string>
+    <string name="splash_tagline">Bite-sized CS instead of doomscrolling.</string>
+
+    <!-- Navigation -->
+    <string name="nav_feed">Feed</string>
+    <string name="nav_review">Review</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_admin">Admin</string>
+
+    <!-- Topics -->
+    <string name="topic_all">All</string>
+    <string name="topic_programming">Programming</string>
+    <string name="topic_cybersecurity">Cyber &amp; Nets</string>
+    <string name="topic_ai_ml">AI &amp; ML</string>
+    <string name="topic_databases_cloud">DB &amp; Cloud</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome back, curious mind</string>
+    <string name="login_subtitle">30-second CS insights waiting for you.</string>
+    <string name="signup_title">Join BEYOND CS</string>
+    <string name="signup_subtitle">Pick your favorite CS topics and learn daily.</string>
+    <string name="hint_name">Your name (e.g. Emna)</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password (6+ characters)</string>
+    <string name="label_pick_interests">What makes you curious? (pick 1+)</string>
+    <string name="btn_login">Log in</string>
+    <string name="btn_signup">Create account</string>
+    <string name="link_to_signup">New here? Create an account</string>
+    <string name="link_to_login">Already have an account? Log in</string>
+    <string name="err_empty_fields">Please fill in all fields first.</string>
+    <string name="err_short_password">Password should be at least 6 characters.</string>
+    <string name="err_pick_one_interest">Pick at least one topic so we can personalize your feed.</string>
+    <string name="err_auth_generic">Auth failed: %1$s</string>
+
+    <!-- Feed -->
+    <string name="greeting_morning">Good morning, %1$s</string>
+    <string name="greeting_afternoon">Good afternoon, %1$s</string>
+    <string name="greeting_evening">Good evening, %1$s</string>
+    <string name="greeting_default_name">Explorer</string>
+    <string name="streak_badge">%1$d</string>
+    <string name="read_time_fmt">~%1$d min read</string>
+    <string name="read_time_sec">~30 sec read</string>
+    <string name="source_fmt">Source: %1$s</string>
+    <string name="ask_ai_soon">Ask AI • soon</string>
+    <string name="action_got_it">Got it</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_hide">Hide</string>
+    <string name="toast_snoozed">Snoozed for 24 hours. See you tomorrow!</string>
+    <string name="toast_hidden">Got it, we will show less like this.</string>
+    <string name="toast_streak_up">Streak %1$d days! Keep the spark alive!</string>
+    <string name="snackbar_quiz_ready">Fact logged! Quick 10s quiz ready?</string>
+    <string name="snackbar_take_quiz">Quiz me</string>
+    <string name="empty_feed_title">You\'re all caught up!</string>
+    <string name="empty_feed_body">Go touch some grass for a minute, or load starter CS facts below.</string>
+    <string name="btn_seed_facts">Load 30 Starter Facts</string>
+    <string name="error_generic_title">Oops, hiccup in the matrix</string>
+    <string name="btn_retry">Try again</string>
+
+    <!-- Quiz -->
+    <string name="quiz_badge">Quick Check</string>
+    <string name="quiz_loading">Loading your mini quiz...</string>
+    <string name="quiz_correct_title">Spot on!</string>
+    <string name="quiz_wrong_title">Nice try! Here\'s why:</string>
+    <string name="btn_quiz_done">Back to feed</string>
+    <string name="quiz_not_found">No quiz attached to this fact yet.</string>
+
+    <!-- Review -->
+    <string name="review_title">Look-backs</string>
+    <string name="review_subtitle">Spaced repetition so CS sticks in your brain.</string>
+    <string name="review_due_count">%1$d due for review</string>
+    <string name="review_tap_to_flip">Tap card to reveal explanation</string>
+    <string name="review_tap_to_hide">Tap card to hide explanation</string>
+    <string name="btn_remember">I remember</string>
+    <string name="btn_forgot">Forgot</string>
+    <string name="toast_remembered">Locked in! Next review in %1$d days.</string>
+    <string name="toast_forgot">No stress! We will bring it back tomorrow.</string>
+    <string name="empty_review_title">Memory bank clear!</string>
+    <string name="empty_review_body">Read a few facts in your Feed and come back in a couple of days.</string>
+
+    <!-- Saved Links -->
+    <string name="saved_title">Saved Links</string>
+    <string name="saved_subtitle">Articles &amp; docs shared from anywhere.</string>
+    <string name="btn_add_link">Save link</string>
+    <string name="dialog_save_title">Save to BEYOND</string>
+    <string name="hint_link_url">https://...</string>
+    <string name="hint_link_title">Title (e.g. How DNS works)</string>
+    <string name="hint_link_note">Quick note (optional)</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="err_invalid_url">Please enter a valid URL.</string>
+    <string name="toast_link_saved">Link tucked safely into BEYOND!</string>
+    <string name="toast_link_deleted">Link removed.</string>
+    <string name="empty_saved_title">Nothing saved yet</string>
+    <string name="empty_saved_body">Share any link from your browser into BEYOND CS or tap + to save one.</string>
+
+    <!-- Profile -->
+    <string name="profile_stats_read">Facts Read</string>
+    <string name="profile_stats_quiz">Quiz Accuracy</string>
+    <string name="profile_stats_streak">Day Streak</string>
+    <string name="profile_interests_title">Your Interests</string>
+    <string name="profile_interests_hint">Tap chips to update your personalized feed.</string>
+    <string name="toast_interests_updated">Interests updated!</string>
+    <string name="btn_logout">Log out</string>
+    <string name="toast_seed_success">Loaded 30 facts &amp; 15 quizzes! Pull to refresh.</string>
+    <string name="toast_seed_already">Starter facts are already loaded!</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_title">Owner Studio</string>
+    <string name="admin_tab_inbox">Inbox</string>
+    <string name="admin_tab_add">Add</string>
+    <string name="admin_tab_sources">Sources</string>
+    <string name="admin_tab_topics">Topics</string>
+
+    <!-- Admin Inbox -->
+    <string name="inbox_needs_review">Needs review</string>
+    <string name="inbox_no_draft">No AI draft yet — tap to write</string>
+    <string name="inbox_view_source">View source</string>
+    <string name="inbox_approve">Approve</string>
+    <string name="inbox_skip">Skip</string>
+    <string name="inbox_load_more">Load more</string>
+    <string name="inbox_bulk_count">%1$d selected</string>
+    <string name="inbox_approve_selected">Approve selected</string>
+    <string name="inbox_skip_selected">Skip selected</string>
+    <string name="inbox_clear_selection">Clear</string>
+    <string name="inbox_suggested_new_topic">AI suggests new topic: %1$s</string>
+    <string name="inbox_approved_snack">Published to feed!</string>
+    <string name="inbox_skipped_snack">Skipped candidate.</string>
+    <string name="inbox_undo">UNDO</string>
+    <string name="inbox_undone">Action undone!</string>
+    <string name="inbox_bulk_done">Updated %1$d candidates.</string>
+    <string name="empty_inbox_title">Inbox zero.</string>
+    <string name="empty_inbox_body">The internet is quiet for now.</string>
+
+    <!-- Edit Draft / Manual Add -->
+    <string name="edit_draft_title">Edit &amp; Publish</string>
+    <string name="btn_publish">Publish</string>
+    <string name="add_manual_title">Create a Fact</string>
+    <string name="add_paste_link_title">Queue Link for AI</string>
+    <string name="add_paste_link_hint">Paste an article URL and the fetcher will draft it on its next run.</string>
+    <string name="btn_queue_link">Queue for AI</string>
+    <string name="toast_link_queued">Queued in Inbox for AI drafting!</string>
+    <string name="hint_fact_title">Fact title</string>
+    <string name="hint_fact_body">Short body (2-4 sentences)</string>
+    <string name="hint_fact_emoji">Emoji (e.g. ⚡)</string>
+    <string name="hint_fact_read_mins">Minutes (1-3)</string>
+    <string name="hint_fact_difficulty">Difficulty (1-3)</string>
+    <string name="hint_source_name">Source name (e.g. Cloudflare Blog)</string>
+    <string name="hint_source_url">Source URL (https://...)</string>
+    <string name="label_topic">Topic</string>
+    <string name="label_optional_quiz">Optional Quick Quiz</string>
+    <string name="hint_quiz_question">Quiz question (optional)</string>
+    <string name="hint_quiz_opt_1">Option 1</string>
+    <string name="hint_quiz_opt_2">Option 2</string>
+    <string name="hint_quiz_opt_3">Option 3</string>
+    <string name="hint_quiz_opt_4">Option 4</string>
+    <string name="hint_quiz_correct">Correct option index (0-3)</string>
+    <string name="hint_quiz_explanation">Explanation</string>
+    <string name="toast_published">Published to BEYOND CS!</string>
+    <string name="err_quiz_incomplete">Please fill question and at least 3 options.</string>
+
+    <!-- Admin Sources -->
+    <string name="sources_add_btn">Add source</string>
+    <string name="sources_import_btn">Seed 12 starter RSS feeds</string>
+    <string name="sources_migrate_btn">Migrate existing facts -> published</string>
+    <string name="sources_last_fetched">Last fetched: %1$s</string>
+    <string name="sources_never_fetched">Never fetched yet</string>
+    <string name="sources_error_fmt">Error: %1$s</string>
+    <string name="dialog_add_source_title">Add RSS / Atom Source</string>
+    <string name="hint_source_feed_url">RSS/Atom feed URL (https://...)</string>
+    <string name="toast_source_saved">Source saved!</string>
+    <string name="toast_source_deleted">Source removed.</string>
+    <string name="toast_sources_seeded">Starter feeds imported!</string>
+    <string name="toast_migration_done">Migrated %1$d facts to published!</string>
+
+    <!-- Admin Topics -->
+    <string name="topics_add_btn">Add topic</string>
+    <string name="topics_seed_btn">Seed 4 default topics</string>
+    <string name="dialog_topic_title">Topic Details</string>
+    <string name="hint_topic_name">Topic name</string>
+    <string name="hint_topic_emoji">Emoji (e.g. 🔐)</string>
+    <string name="hint_topic_order">Display order (1, 2, 3...)</string>
+    <string name="label_pick_pastel">Pick pastel color</string>
+    <string name="toast_topic_saved">Topic saved!</string>
+    <string name="toast_topics_seeded">Default topics created in Firestore!</string>
+</resources>

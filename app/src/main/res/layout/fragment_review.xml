@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_md">
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                style="@style/Beyond.Text.Headline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/review_title" />
+            <TextView
+                style="@style/Beyond.Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/review_subtitle" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/tvDueCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_pill_badge"
+            android:backgroundTint="@color/accent_primary_soft"
+            android:fontFamily="@font/poppins_semibold"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp"
+            android:text="0 due"
+            android:textColor="@color/accent_primary"
+            android:textSize="12sp" />
+    </LinearLayout>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:layout_weight="1">
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="center" />
+        <!-- Flashcard View -->
+        <LinearLayout
+            android:id="@+id/reviewContent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <FrameLayout
+                android:id="@+id/flashcardContainer"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true">
+                <!-- FRONT OF FLASHCARD -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardFront"
+                    style="@style/Beyond.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="@dimen/spacing_xs"
+                    app:cardBackgroundColor="@color/topic_prog_card">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="@dimen/spacing_lg">
+                        <TextView
+                            android:id="@+id/tvFrontEmoji"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="💡"
+                            android:textSize="48sp" />
+                        <TextView
+                            android:id="@+id/tvFrontTopic"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_md"
+                            android:background="@drawable/bg_pill_badge"
+                            android:fontFamily="@font/nunito_bold"
+                            android:paddingHorizontal="14dp"
+                            android:paddingVertical="5dp"
+                            android:textSize="12sp" />
+                        <TextView
+                            android:id="@+id/tvFrontTitle"
+                            style="@style/Beyond.Text.Display"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_lg"
+                            android:gravity="center"
+                            android:textSize="24sp" />
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xl"
+                            android:gravity="center"
+                            android:orientation="horizontal">
+                            <ImageView
+                                android:layout_width="16dp"
+                                android:layout_height="16dp"
+                                android:contentDescription="@string/review_tap_to_flip"
+                                android:src="@drawable/ic_flip" />
+                            <TextView
+                                style="@style/Beyond.Text.Caption"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:text="@string/review_tap_to_flip" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <!-- BACK OF FLASHCARD -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardBack"
+                    style="@style/Beyond.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="@dimen/spacing_xs"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/bg_surface">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="@dimen/spacing_lg">
+                        <TextView
+                            android:id="@+id/tvBackTitle"
+                            style="@style/Beyond.Text.CardTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center" />
+                        <TextView
+                            android:id="@+id/tvBackBody"
+                            style="@style/Beyond.Text.CardBody"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_md"
+                            android:gravity="center"
+                            android:textSize="16sp" />
+                        <TextView
+                            android:id="@+id/tvBackSource"
+                            style="@style/Beyond.Text.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_lg" />
+                        <TextView
+                            style="@style/Beyond.Text.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_md"
+                            android:text="@string/review_tap_to_hide" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </FrameLayout>
+            <!-- 2-Button Check -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnForgot"
+                    style="@style/Beyond.Button.Action"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginEnd="@dimen/spacing_sm"
+                    android:layout_weight="1"
+                    android:text="@string/btn_forgot"
+                    android:textColor="@color/error_color"
+                    app:backgroundTint="@color/error_bg" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRemember"
+                    style="@style/Beyond.Button.Primary"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_remember"
+                    app:backgroundTint="@color/success_color" />
+            </LinearLayout>
+        </LinearLayout>
+        <!-- Empty State -->
+        <LinearLayout
+            android:id="@+id/emptyState"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_lg"
+            android:visibility="gone">
+            <ImageView
+                android:layout_width="140dp"
+                android:layout_height="120dp"
+                android:contentDescription="@string/empty_review_title"
+                android:src="@drawable/ic_empty_review" />
+            <TextView
+                style="@style/Beyond.Text.Headline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:gravity="center"
+                android:text="@string/empty_review_title" />
+            <TextView
+                style="@style/Beyond.Text.CardBody"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:gravity="center"
+                android:text="@string/empty_review_body" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

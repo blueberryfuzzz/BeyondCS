@@ -1,0 +1,73 @@
+[
+  {
+    "name": "The Go Blog",
+    "feedUrl": "https://go.dev/blog/feed.atom",
+    "topic": "programming",
+    "enabled": true
+  },
+  {
+    "name": "The Rust Blog",
+    "feedUrl": "https://blog.rust-lang.org/feed.xml",
+    "topic": "programming",
+    "enabled": true
+  },
+  {
+    "name": "Django Weblog",
+    "feedUrl": "https://www.djangoproject.com/rss/weblog/",
+    "topic": "programming",
+    "enabled": true
+  },
+  {
+    "name": "Google Online Security",
+    "feedUrl": "https://security.googleblog.com/feeds/posts/default",
+    "topic": "cybersecurity",
+    "enabled": true
+  },
+  {
+    "name": "Krebs on Security",
+    "feedUrl": "https://krebsonsecurity.com/feed/",
+    "topic": "cybersecurity",
+    "enabled": true
+  },
+  {
+    "name": "Cloudflare Blog",
+    "feedUrl": "https://blog.cloudflare.com/rss/",
+    "topic": "cybersecurity",
+    "enabled": true
+  },
+  {
+    "name": "Hugging Face Blog",
+    "feedUrl": "https://huggingface.co/blog/feed.xml",
+    "topic": "ai_ml",
+    "enabled": true
+  },
+  {"name": "Google DeepMind Blog",
+    "feedUrl": "https://deepmind.google/blog/rss.xml",
+    "topic": "ai_ml",
+    "enabled": true
+  },
+  {
+    "name": "OpenAI News",
+    "feedUrl": "https://openai.com/news/rss.xml",
+    "topic": "ai_ml",
+    "enabled": true
+  },
+  {
+    "name": "Kubernetes Blog",
+    "feedUrl": "https://kubernetes.io/feed.xml",
+    "topic": "databases_cloud",
+    "enabled": true
+  },
+  {
+    "name": "AWS News Blog",
+    "feedUrl": "https://aws.amazon.com/blogs/aws/feed/",
+    "topic": "databases_cloud",
+    "enabled": true
+  },
+  {
+    "name": "Google Cloud Blog",
+    "feedUrl": "https://cloud.google.com/blog/products/gcp/rss.xml",
+    "topic": "databases_cloud",
+    "enabled": true
+  }
+]
