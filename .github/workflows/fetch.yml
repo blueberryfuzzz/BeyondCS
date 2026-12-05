@@ -1,91 +1,38 @@
 name: Fetch & AI Draft CS Facts
+
 on:
   schedule:
-    # Runs twice daily at 07:00 UTC and 19:00 UTC
     - cron: "0 7,19 * * *"
   workflow_dispatch:
+
 concurrency:
   group: beyond-cs-fetcher
   cancel-in-progress: false
+
 jobs:
   fetch:
-  runs-on: ubuntu-latest
-  timeout-minutes: 15
-  steps:
-    - name: Checkout repository
-  uses: actions/checkout@v4
-    - name: Set up Python 3.11
-  uses: actions/setup-python@v5
-  with:
-  python-version: "3.11"
-  cache: "pip"
-  cache-dependency-path: fetcher/requirements.txt
-    - name: Install dependencies
-  run: pip install -r fetcher/requirements.txt
-    - name: Run BEYOND CS fetcher
-  env:
-  FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-  LLM_PROVIDER: "gemini"
-  LLM_MODEL: "gemini-3.5-flash-lite"
-  MAX_NEW_PER_SOURCE: "3"
-  MAX_NEW_PER_RUN: "15"
-  run: python fetcher/fetch.py
-MODIFIED/NEW: .gitignore
-  Gitignore
-# Android & Gradle
-  *.iml
-  .gradle/
-  local.properties
-  .idea/
-  build/
-                app/build/
-                captures/
-                .externalNativeBuild/
-                .cxx/
-  # Secrets & Service Account Keys (NEVER commit!)
-                service-account*.json
-                *firebase-adminsdk*.json
-                *.pem
-                .env
-  # Python
-                __pycache__/
-                *.py[cod]
-                .venv/
-                16. Step-by-Step Owner Setup Guide (SETUP.md)
-                NEW: SETUP.md
-                Markdown
-  # BEYOND CS — Owner & AI Pipeline Setup Guide
-                Follow these exact steps in order to enable the owner-only Admin studio and automated AI content pipeline on
-                the 100% free tier.
-                ---
-  ### (a) Create your `admins/{uid}` document in Firebase Console
-                1. Run the Android app and sign in (or sign up) with your owner email account.
-                2. Open **Firebase Console -> Authentication -> Users** and copy your **User UID**.
-                3. Open **Firestore Database -> Data -> Start collection**:
-                  - Collection ID: `admins`
-                  - Document ID: paste **your User UID**
-                  - Field: `createdAt` | Type: `timestamp` | Value: *now*
-                  - Click **Save**.
-                4. Open **Firestore Database -> Rules**, paste the updated `firestore.rules` from this repo, and click
-  **Publish**.
-                5. Restart the app — an **Admin** tab now appears in your bottom navigation bar! (Other users will never see
-                it.)
-                ---
-  ### (b) Create a Firebase Service Account & add `FIREBASE_SERVICE_ACCOUNT`
-                1. In Firebase Console, click the **Gear icon -> Project settings -> Service accounts**.
-                2. Click **Generate new private key -> Generate key** (downloads a `.json` file).
-                - **Never commit this file to GitHub** (`.gitignore` already blocks it).
-                3. Open your GitHub repository -> **Settings -> Secrets and variables -> Actions -> New repository secret**:
-                  - Name: `FIREBASE_SERVICE_ACCOUNT`
-                  - Secret: paste the **entire contents** of the downloaded `.json` file.
-                ---
-  ### (c) Get a free Gemini API key & add `GEMINI_API_KEY`
-                1. Go to **Google AI Studio** (`https://aistudio.google.com`) and sign in with a personal Google account (no
-                credit card / no billing account needed for the free tier).
-                2. Click **Get API key -> Create API key**.
-                3. In GitHub **Settings -> Secrets and variables -> Actions -> New repository secret**:
-                  - Name: `GEMINI_API_KEY`
-                  - Secret: paste your Gemini API key.
-                ---
-  ### (d) Push the repository to GitHub
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: fetcher/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r fetcher/requirements.txt
+
+      - name: Run BEYOND CS fetcher
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_PROVIDER: "gemini"
+          LLM_MODEL: "gemini-3.5-flash-lite"
+          MAX_NEW_PER_SOURCE: "3"
+          MAX_NEW_PER_RUN: "15"
+        run: python fetcher/fetch.py
